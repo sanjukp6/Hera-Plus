@@ -319,14 +319,7 @@ End users **do not** need Docker or any SDK installed. Once the server is deploy
 
 ---
 
-## Authors
 
-- **Emma Humphreys** — *Frontend development + Pitching* — [emqings](https://github.com/emqings)
-- **Saldon Topjor** — *Full-stack development* — [topshelff](https://github.com/topshelff)
-- **Sophie Atkinson** — *Backend development* — [shatkinson22](https://github.com/shatkinson22)
-- **Sherry Sun** — *Backend development + Pitch slides* — [shersxn](https://github.com/shersxn)
-
----
 
 ## Acknowledgments & Credits
 
